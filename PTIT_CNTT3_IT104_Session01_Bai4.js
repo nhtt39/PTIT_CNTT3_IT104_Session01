@@ -1,0 +1,15 @@
+function checkParity(num) {
+    if (typeof num !== 'number' || !Number.isInteger(num)) {
+        return `${num} not is number`;
+    }
+    
+    if (num % 2 === 0) {
+        return `${num} is an even number`;
+    } else {
+        return `${num} is odd`;
+    }
+}
+
+console.log(checkParity('a')); // a not is number
+console.log(checkParity(10));  // 10 is an even number
+console.log(checkParity(7));   // 7 is odd
